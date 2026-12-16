@@ -1,0 +1,371 @@
+LuckyWheel 1.0.0 | Paper | 2026-12-14 | Selected local test log lines
+SHA-256 42e6fa370b7f221d5a9a91acd4251f72c97e05e37212cc21e81b7b3a5680e1c5
+
+Paper 1.21.11 e2e-21
+[13:38:31 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:38:31 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 1.21.11-R0.1-SNAPSHOT | Java 21
+[13:38:31 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 1.21.11-R0.1-SNAPSHOT · Java 21
+[13:39:10 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:39:10 INFO]: 【幸运大转盘】 floor1, lottery
+[13:39:11 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Paper 1.21.11 e2e-25
+[13:39:21 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:39:21 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 1.21.11-R0.1-SNAPSHOT | Java 25
+[13:39:22 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 1.21.11-R0.1-SNAPSHOT · Java 25
+[13:39:31 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:39:31 INFO]: 【幸运大转盘】 
+[13:39:31 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Protocol 1.21.11
+CHAT 【幸运大转盘】 
+CHAT 【幸运大转盘】 请右键点击方块表面放置 floor1，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 floor1。
+STATS {"text":101,"block":22,"hits":4,"packets":202,"titles":0,"updates":101,"started":0,"results":0,"held":"empty"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 floor1 · floor1 · online · 2.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 127/360 · 127/3600 · 0° · 
+CHAT 【幸运大转盘】 已完成 floor1
+CHAT 【幸运大转盘】 请右键点击方块表面放置 lottery，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 lottery。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 174/3600 · 0° · 
+STATS {"text":125,"block":24,"hits":25,"packets":1202,"titles":0,"updates":601,"started":0,"results":0,"held":"empty"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+STATS {"text":125,"block":24,"hits":25,"packets":1560,"titles":0,"updates":65,"started":1,"results":0,"held":"empty"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · SPINNING
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 174/3600 · 162.22794° · 
+CHAT 【幸运大转盘】
+恭喜 LWTester 被幸运转盘选中！
+中奖概率：100%
+STATS {"text":125,"block":24,"hits":25,"packets":6565,"titles":2,"updates":65,"started":1,"results":1,"held":"empty"}
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 5
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID diamond
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID e2
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+STATS {"text":128,"block":24,"hits":25,"packets":7833,"titles":2,"updates":699,"started":1,"results":1,"held":"stone"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 设置已保存，本轮结束后应用。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT [Server: Gave 1 [Diamond] to LWTester]
+CHAT 【幸运大转盘】
+恭喜 钻石 ×64 被幸运转盘选中！
+中奖概率：75%
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 6
+STATS {"text":128,"block":24,"hits":25,"packets":9449,"titles":4,"updates":827,"started":2,"results":2,"held":"stick"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 7
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 save
+STATS {"text":125,"block":24,"hits":25,"packets":10159,"titles":4,"updates":1080,"started":3,"results":2,"held":"stick"}
+
+Paper 26.1.1 final-25
+[13:38:33 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:38:33 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.1.1.build.29-alpha | Java 25
+[13:38:33 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.1.1.build.29-alpha · Java 25
+[13:38:33 INFO]: 【幸运大转盘】 bench, floor1, lottery
+[13:38:33 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:33 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:33 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:33 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:38:33 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:38:33 INFO]: 【幸运大转盘】 Paper test 开始抽奖！
+[13:38:33 INFO]: 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+[13:38:34 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:38 INFO]: 【幸运大转盘】 已完成 save
+[13:38:38 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 2
+[13:38:38 INFO]: 【幸运大转盘】 保留期内完成次数 2
+[13:38:38 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 1
+[13:38:39 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Paper 26.1.1 cross-25
+[13:40:30 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:40:30 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.1.1.build.29-alpha | Java 25
+[13:40:30 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.1.1.build.29-alpha · Java 25
+[13:40:32 INFO]: 【幸运大转盘】 已完成 floor1
+[13:40:32 INFO]: 【幸运大转盘】 已完成 lottery
+[13:41:11 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:11 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:41:11 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:11 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Protocol 26.1.1
+CHAT 【幸运大转盘】 bench
+CHAT 【幸运大转盘】 请右键点击方块表面放置 floor1，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 floor1。
+STATS {"text":230,"block":46,"hits":29,"packets":388,"titles":0,"updates":230,"started":0,"results":0,"held":"stick"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 floor1 · floor1 · online · 2.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 127/360 · 305/3600 · 0° · 
+CHAT 【幸运大转盘】 已完成 floor1
+CHAT 【幸运大转盘】 请右键点击方块表面放置 lottery，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 lottery。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 352/3600 · 0° · 
+STATS {"text":254,"block":48,"hits":50,"packets":1388,"titles":0,"updates":730,"started":0,"results":0,"held":"stick"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+STATS {"text":254,"block":48,"hits":50,"packets":1560,"titles":0,"updates":65,"started":1,"results":0,"held":"empty"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · SPINNING
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 352/3600 · 259.996283° · 
+CHAT 【幸运大转盘】
+恭喜 LWTester 被幸运转盘选中！
+中奖概率：100%
+STATS {"text":254,"block":48,"hits":50,"packets":6565,"titles":2,"updates":65,"started":1,"results":1,"held":"empty"}
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 4
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID diamond
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID e2
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+STATS {"text":257,"block":48,"hits":50,"packets":7833,"titles":2,"updates":699,"started":1,"results":1,"held":"stone"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 设置已保存，本轮结束后应用。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】
+恭喜 幸运星 被幸运转盘选中！
+中奖概率：25%
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 5
+STATS {"text":257,"block":48,"hits":50,"packets":9109,"titles":4,"updates":827,"started":2,"results":2,"held":"stick"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 6
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 save
+STATS {"text":254,"block":48,"hits":50,"packets":9819,"titles":4,"updates":1080,"started":3,"results":2,"held":"stick"}
+
+Paper 26.1.2 final-25
+[13:38:47 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:38:47 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.1.2.build.74-stable | Java 25
+[13:38:48 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.1.2.build.74-stable · Java 25
+[13:38:48 INFO]: 【幸运大转盘】 bench, floor1, lottery
+[13:38:48 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:48 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:48 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:48 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:38:48 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:38:48 INFO]: 【幸运大转盘】 Paper test 开始抽奖！
+[13:38:48 INFO]: 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+[13:38:49 INFO]: 【幸运大转盘】 已完成 bench
+[13:38:53 INFO]: 【幸运大转盘】 已完成 save
+[13:38:53 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 2
+[13:38:53 INFO]: 【幸运大转盘】 保留期内完成次数 2
+[13:38:53 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 2
+[13:38:53 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Paper 26.1.2 cross-25
+[13:40:34 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:40:34 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.1.2.build.74-stable | Java 25
+[13:40:34 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.1.2.build.74-stable · Java 25
+[13:40:36 INFO]: 【幸运大转盘】 已完成 floor1
+[13:40:36 INFO]: 【幸运大转盘】 已完成 lottery
+[13:41:14 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:14 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:41:14 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:15 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Protocol 26.1.2
+CHAT 【幸运大转盘】 bench
+CHAT 【幸运大转盘】 请右键点击方块表面放置 floor1，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 floor1。
+STATS {"text":230,"block":46,"hits":29,"packets":352,"titles":0,"updates":230,"started":0,"results":0,"held":"stick"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 floor1 · floor1 · online · 2.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 127/360 · 305/3600 · 0° · 
+CHAT 【幸运大转盘】 已完成 floor1
+CHAT 【幸运大转盘】 请右键点击方块表面放置 lottery，或 /lw cancel 退出。
+CHAT 【幸运大转盘】 已放置转盘 lottery。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 352/3600 · 0° · 
+STATS {"text":254,"block":48,"hits":50,"packets":1352,"titles":0,"updates":730,"started":0,"results":0,"held":"stick"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+STATS {"text":254,"block":48,"hits":50,"packets":1560,"titles":0,"updates":65,"started":1,"results":0,"held":"empty"}
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · SPINNING
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 352/3600 · 112.427171° · 
+CHAT 【幸运大转盘】
+恭喜 LWTester 被幸运转盘选中！
+中奖概率：100%
+STATS {"text":254,"block":48,"hits":50,"packets":6565,"titles":2,"updates":65,"started":1,"results":1,"held":"empty"}
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 4
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID diamond
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 项目 ID e2
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+STATS {"text":257,"block":48,"hits":50,"packets":7833,"titles":2,"updates":699,"started":1,"results":1,"held":"stone"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 设置已保存，本轮结束后应用。
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT [Server: Gave 1 [Diamond] to LWTester]
+CHAT 【幸运大转盘】
+恭喜 钻石 ×64 被幸运转盘选中！
+中奖概率：75%
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 5
+STATS {"text":257,"block":48,"hits":50,"packets":9449,"titles":4,"updates":827,"started":2,"results":2,"held":"stick"}
+HIT Vec3 { x: 0.5, y: 64.7, z: 1.218 } Vec3 { x: 0.5, y: 65.5, z: 1.218 } Vec3 { x: 0.5, y: 64, z: 3.3 }
+CHAT 【幸运大转盘】 lottery 开始抽奖！
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 页码与总条数 1/1 · 6
+CHAT 【幸运大转盘】 已完成 lottery
+CHAT 【幸运大转盘】 已完成 save
+STATS {"text":254,"block":48,"hits":50,"packets":10159,"titles":4,"updates":1080,"started":3,"results":2,"held":"stick"}
+
+Paper 26.2 final-25
+[13:39:02 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:39:02 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.2.build.135-stable | Java 25
+[13:39:02 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.2.build.135-stable · Java 25
+[13:39:02 INFO]: 【幸运大转盘】 bench
+[13:39:02 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:02 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:02 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:02 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:39:02 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:39:02 INFO]: 【幸运大转盘】 Paper test 开始抽奖！
+[13:39:02 INFO]: 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+[13:39:03 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:07 INFO]: 【幸运大转盘】 已完成 save
+[13:39:07 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 3
+[13:39:07 INFO]: 2026-12-14 13:32:22 · LWObserver · completed · Second 66.666667% · none
+[13:39:07 INFO]: 【幸运大转盘】 保留期内完成次数 3
+[13:39:07 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 1
+[13:39:08 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Paper 26.2 cross-25
+[13:41:24 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:41:24 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.2.build.135-stable | Java 25
+[13:41:24 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.2.build.135-stable · Java 25
+[13:41:26 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:26 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:26 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:30 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:30 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 0° · 
+[13:41:31 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · SPINNING
+[13:41:31 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 329.767392° · 
+[13:41:39 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · HIGHLIGHT
+[13:41:39 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 324.247684° · 
+[13:41:39 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:39 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 4
+[13:41:39 INFO]: 2026-12-14 13:41:38 · LWObserver · completed · First 33.333333% · none
+[13:41:39 INFO]: 2026-12-14 13:32:22 · LWObserver · completed · Second 66.666667% · none
+[13:41:43 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:43 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 324.247684° · 
+[13:41:43 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:43 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Protocol 26.2
+target 177 spawns 188
+packets Counter({99: 5876, 53: 918, 0: 376, 1: 188, 35: 188, 83: 115, 45: 81, 101: 65, 47: 32, 54: 28, 131: 20, 113: 17, 117: 16, 44: 14, 38: 8, 34: 4, 20: 4, 121: 3, 8: 3, 72: 2, 43: 2, 97: 2, 127: 2, 128: 2, 18: 2, 49: 1, 10: 1, 64: 1, 105: 1, 133: 1, 76: 1, 74: 1, 86: 1, 70: 1, 95: 1, 111: 1, 94: 1, 16: 1, 130: 1, 104: 1, 103: 1, 115: 1, 112: 1, 114: 1}) metadata 5876 title 1
+
+Paper 26.3 final-25
+[13:39:16 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:39:16 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.3.build.277-stable | Java 25
+[13:39:17 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.3.build.277-stable · Java 25
+[13:39:17 INFO]: 【幸运大转盘】 已完成 reload
+[13:39:17 INFO]: 【幸运大转盘】 bench
+[13:39:17 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:17 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:17 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:17 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:39:17 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 0° · 
+[13:39:17 INFO]: 【幸运大转盘】 Paper test 开始抽奖！
+[13:39:17 INFO]: 【幸运大转盘】 转盘正在抽奖，请稍后再试！
+[13:39:18 INFO]: 【幸运大转盘】 已完成 bench
+[13:39:22 INFO]: 【幸运大转盘】 已完成 save
+[13:39:22 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 5
+[13:39:22 INFO]: 2026-12-14 13:33:31 · LWObserver · completed · Second 66.666667% · none
+[13:39:22 INFO]: 【幸运大转盘】 保留期内完成次数 4
+[13:39:22 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 1
+[13:39:23 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Paper 26.3 cross-25
+[13:41:20 INFO]: [LuckyWheel] Enabling LuckyWheel v1.0.0
+[13:41:20 INFO]: [LuckyWheel] LuckyWheel 1.0.0 | 26.3.build.277-stable | Java 25
+[13:41:21 INFO]: 【幸运大转盘】 LuckyWheel 1.0.0 · Paper 26.3.build.277-stable · Java 25
+[13:41:23 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:23 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:23 INFO]: 【幸运大转盘】 已完成 bench
+[13:41:26 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:26 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 0° · 
+[13:41:28 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · SPINNING
+[13:41:28 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 22.612172° · 
+[13:41:35 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · HIGHLIGHT
+[13:41:35 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 156.798249° · 
+[13:41:35 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:35 INFO]: 【幸运大转盘】 页码与总条数 1/1 · 6
+[13:41:35 INFO]: 2026-12-14 13:41:35 · LWObserver · completed · Second 66.666667% · none
+[13:41:35 INFO]: 2026-12-14 13:33:31 · LWObserver · completed · Second 66.666667% · none
+[13:41:40 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · IDLE
+[13:41:40 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 0/360 · 0/3600 · 156.798249° · 
+[13:41:40 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:41:40 INFO]: [LuckyWheel] Disabling LuckyWheel v1.0.0
+
+Protocol 26.3
+target 214 spawns 185
+packets Counter({101: 5920, 54: 813, 0: 370, 1: 185, 35: 185, 85: 99, 103: 82, 46: 81, 55: 37, 48: 32, 115: 17, 119: 17, 45: 14, 134: 13, 39: 8, 20: 4, 73: 3, 124: 3, 44: 2, 99: 2, 130: 2, 131: 2, 18: 2, 8: 2, 50: 1, 10: 1, 65: 1, 107: 1, 136: 1, 34: 1, 77: 1, 75: 1, 88: 1, 71: 1, 97: 1, 113: 1, 96: 1, 83: 1, 16: 1, 133: 1, 106: 1, 105: 1, 117: 1, 114: 1, 116: 1}) metadata 5920 title 1
+
+Restart 1.21.11 Java 25
+CHAT LWTester joined the game
+CMD tp @s 0.5 64 3.3 180 0
+CHAT Teleported LWTester to 0.500000, 64.000000, 3.300000
+CMD lw list
+CHAT 【幸运大转盘】 floor1, lottery
+CMD lw debug lottery
+CHAT 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 lottery · lottery · online · 8.0b · 1 · IDLE
+CHAT 【幸运大转盘】 实体数、全服总数、盘面角度、异常 174/360 · 174/3600 · 0° · 
+STATS {"text":125,"block":24,"hits":25,"packets":380,"titles":0,"updates":250,"started":0,"results":0,"held":"stick"}
+CMD lw remove floor1
+CHAT 【幸运大转盘】 已完成 floor1
+CMD lw remove lottery
+CHAT 【幸运大转盘】 已完成 lottery
+STATS {"text":0,"block":0,"hits":0,"packets":380,"titles":0,"updates":250,"started":0,"results":0,"held":"stick"}
+
+
+Additional run · Paper 26.3 · size and removal
+[13:34:40 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 0.0625b · 2 · IDLE
+[13:34:40 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 88/360 · 88/3600 · 105.177926° · 
+[13:34:42 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 1000.0b · 2 · IDLE
+[13:34:42 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 187/360 · 187/3600 · 105.177926° · 
+[13:34:47 INFO]: System chat: Summoned new Text Display
+[13:34:47 INFO]: 【幸运大转盘】 已清理遗留实体 0
+[13:34:47 INFO]: 【幸运大转盘】 ID、名称、模式、直径、参与数、状态 bench · Paper test · weighted · 8.0b · 2 · HIGHLIGHT
+[13:34:47 INFO]: 【幸运大转盘】 实体数、全服总数、盘面角度、异常 178/360 · 178/3600 · 140.336861° · 
+[13:34:48 INFO]: System chat: Test passed. Count: 1
+[13:34:48 INFO]: System chat: Test failed
+[13:34:48 INFO]: System chat: Test failed
+[13:34:48 INFO]: 2026-12-14 13:34:47 · CONSOLE · removed · — · none
+[13:34:49 INFO]: 2026-12-14 13:34:47 · CONSOLE · removed · — · none
+[13:34:49 INFO]: 【幸运大转盘】 已清理遗留实体 0

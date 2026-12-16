@@ -1,0 +1,83 @@
+name: LuckyWheel
+main: com.luckywheel.LuckyWheelPlugin
+version: 1.0.0
+api-version: '1.21.11'
+description: 幸运大转盘
+commands:
+  luckywheel:
+    aliases: [lw, wheel]
+    description: 幸运大转盘
+    usage: /lw help
+permissions:
+  luckywheel.use:
+    description: 使用、帮助与列表
+    default: true
+  luckywheel.spin:
+    description: 右键或命令抽奖
+    default: true
+  luckywheel.admin:
+    description: 全部权限、保存和设置附加权限
+    default: op
+    children:
+      luckywheel.use: true
+      luckywheel.spin: true
+      luckywheel.create: true
+      luckywheel.remove: true
+      luckywheel.edit: true
+      luckywheel.move: true
+      luckywheel.size: true
+      luckywheel.color: true
+      luckywheel.entry: true
+      luckywheel.animation: true
+      luckywheel.broadcast: true
+      luckywheel.reward: true
+      luckywheel.reload: true
+      luckywheel.history: true
+      luckywheel.debug: true
+      luckywheel.cleanup: true
+      luckywheel.bypass.cooldown: true
+  luckywheel.create:
+    description: 创建、复制
+    default: op
+  luckywheel.remove:
+    description: 删除
+    default: op
+  luckywheel.edit:
+    description: 管理及控制轮次
+    default: op
+  luckywheel.move:
+    description: 位置与朝向
+    default: op
+  luckywheel.size:
+    description: 尺寸和指针
+    default: op
+  luckywheel.color:
+    description: 主题及配色
+    default: op
+  luckywheel.entry:
+    description: 参与项、筛选与权重
+    default: op
+  luckywheel.animation:
+    description: 动画设置
+    default: op
+  luckywheel.broadcast:
+    description: 结果公告
+    default: op
+  luckywheel.reward:
+    description: 管理控制台与玩家奖励指令，仅授予可信管理员
+    default: op
+  luckywheel.reload:
+    description: 重载
+    default: op
+  luckywheel.history:
+    description: 历史与统计
+    default: op
+  luckywheel.debug:
+    description: 诊断与修复
+    default: op
+  luckywheel.cleanup:
+    description: 清理遗留实体
+    default: op
+  luckywheel.bypass.cooldown:
+    description: 忽略冷却，不绕过旋转锁
+    default: op

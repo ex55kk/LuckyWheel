@@ -1,0 +1,76 @@
+create <ID> [auto|floor|wall|ceiling|floating] [128px]
+cancel
+remove <ID>
+list
+info <ID>
+rename <ID> <name>
+move <ID>
+tp <ID>
+clone <ID> <new-ID>
+select <ID|nearest>
+hide <ID>
+show <ID>
+size <ID> <size>
+thickness <ID> <size>
+position <ID> <X> <Y> <Z>
+offset <ID> <X> <Y> <Z>
+rotate <ID> <Yaw> <Pitch> <Roll>
+facing <ID> <direction>
+placement <ID> <mode>
+pointerangle <ID> <degrees>
+textsize <ID> <scale>
+pointersize <ID> <scale>
+borderwidth <ID> <ratio>
+mode <ID> <mode>
+entry add <ID> [--id=entry-ID] <name>
+entry remove <ID> <entry-ID>
+entry edit <ID> <entry-ID> <new-name>
+entry clear <ID>
+entry list <ID> [page]
+entry weight <ID> <entry-ID> <weight>
+entry color <ID> <entry-ID> <color>
+entry textcolor <ID> <entry-ID> <color>
+entry import <ID> <file>
+entry export <ID> <file>
+exclude add <ID> <player>
+exclude remove <ID> <player>
+exclude list <ID>
+filter <ID> <field> <value>
+theme <ID> <theme>
+palette <ID> <color1> [color2 ...]
+color <ID> <part> <color>
+randomcolor <ID>
+duration <ID> <seconds>
+speed <ID> <turns-per-second>
+rounds <ID> <min> <max>
+direction <ID> <direction>
+animation <ID> <type>
+timing <ID> <accel-sec> <brake-sec> <update-tick> <highlight-tick>
+sound <ID> <true|false>
+particle <ID> <true|false>
+cooldown <ID> <seconds>
+spin <ID>
+stop <ID>
+cancelspin <ID>
+reset <ID>
+refresh <ID>
+broadcast <ID> <true|false>
+title <ID> <true|false>
+actionbar <ID> <true|false>
+bossbar <ID> <true|false>
+firework <ID> <true|false>
+range <ID> <scope>
+radius <ID> <blocks>
+reward add <ID> <entry-ID> [console|player] <command>
+reward list <ID> <entry-ID>
+reward clear <ID> <entry-ID>
+permission <ID> <node|->
+reload
+save
+history <ID> [page]
+stats <ID> [page]
+debug <ID>
+repair <ID>
+cleanup
+version
+help [page]

@@ -1,0 +1,7 @@
+/target/
+/work/
+/dist/
+/outputs/
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,33 @@
+language: zh_CN
+placement-preview: true
+interaction-reach: 4.5
+history-days: 90
+render:
+  quality: AUTO
+  per-wheel: 360
+  total: 3600
+  spawn-per-tick: 36
+  distance: 64
+  label-limit: 16
+# 下列转盘初始值在创建时复制。debounce 为全局设置，单位为 tick。
+online:
+  debounce: 10
+  include-op: true
+  include-starter: true
+  include-spectator: true
+  exclude: []
+  display-name: false
+  world-only: false
+  radius: 0
+  permission: ''
+  offline: keep
+appearance:
+  heading: true
+  hint: true
+  glow: false
+  firework: false
+animation:
+  acceleration: 1.2
+  deceleration: 3.5
+  interval: 2
+  highlight-ticks: 60

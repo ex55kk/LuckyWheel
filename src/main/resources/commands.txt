@@ -1,0 +1,76 @@
+create <ID> [auto|floor|wall|ceiling|floating] [128px]
+cancel
+remove <ID>
+list
+info <ID>
+rename <ID> <名称>
+move <ID>
+tp <ID>
+clone <ID> <新ID>
+select <ID或nearest>
+hide <ID>
+show <ID>
+size <ID> <尺寸>
+thickness <ID> <尺寸>
+position <ID> <X> <Y> <Z>
+offset <ID> <X> <Y> <Z>
+rotate <ID> <Yaw> <Pitch> <Roll>
+facing <ID> <方向>
+placement <ID> <模式>
+pointerangle <ID> <度数>
+textsize <ID> <倍数>
+pointersize <ID> <倍数>
+borderwidth <ID> <比例>
+mode <ID> <模式>
+entry add <ID> [--id=项目ID] <名称>
+entry remove <ID> <项目ID>
+entry edit <ID> <项目ID> <新名称>
+entry clear <ID>
+entry list <ID> [页码]
+entry weight <ID> <项目ID> <权重>
+entry color <ID> <项目ID> <颜色>
+entry textcolor <ID> <项目ID> <颜色>
+entry import <ID> <文件名>
+entry export <ID> <文件名>
+exclude add <ID> <玩家>
+exclude remove <ID> <玩家>
+exclude list <ID>
+filter <ID> <字段> <值>
+theme <ID> <主题>
+palette <ID> <颜色1> [颜色2 ...]
+color <ID> <组件> <颜色>
+randomcolor <ID>
+duration <ID> <秒>
+speed <ID> <圈每秒>
+rounds <ID> <最少> <最多>
+direction <ID> <方向>
+animation <ID> <类型>
+timing <ID> <加速秒> <减速秒> <更新tick> <高亮tick>
+sound <ID> <true或false>
+particle <ID> <true或false>
+cooldown <ID> <秒>
+spin <ID>
+stop <ID>
+cancelspin <ID>
+reset <ID>
+refresh <ID>
+broadcast <ID> <true或false>
+title <ID> <true或false>
+actionbar <ID> <true或false>
+bossbar <ID> <true或false>
+firework <ID> <true或false>
+range <ID> <范围>
+radius <ID> <格数>
+reward add <ID> <项目ID> [console或player] <指令>
+reward list <ID> <项目ID>
+reward clear <ID> <项目ID>
+permission <ID> <节点或->
+reload
+save
+history <ID> [页码]
+stats <ID> [页码]
+debug <ID>
+repair <ID>
+cleanup
+version
+help [页码]
